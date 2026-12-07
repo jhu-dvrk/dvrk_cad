@@ -1,6 +1,6 @@
+# PSM CAD models
 
-WARNING: keep this private, we are not sure about the licence yet 
+These CAD models were originally provided by the University of Western Ontario
+([UWO](https://www.uwo.ca/)).
 
-Originally from uwo.ca
-rvpatel@uwo.ca
-
+Original contact: rvpatel@uwo.ca
